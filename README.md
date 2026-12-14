@@ -1,5 +1,8 @@
 # Mirante module samples
 
+> [!WARNING]
+> **Mirante is deprecated in favour of [Mirante Pages](https://github.com/rrgmc/mirantepages).** Mirante became too complex and hard to use, and Mirante Pages is a much simpler app. This repository is no longer maintained.
+
 Small sample modules for [Mirante](https://github.com/rrgmc/mirante), a personal desktop dashboard. Each one shows one thing a module can do, with the least code that does it. Read them beside [writing a module](https://github.com/rrgmc/mirante-core/blob/master/docs/writing-a-module.md) in the core.
 
 | Sample | Shows |
